@@ -1,0 +1,8 @@
+name = "kiblat-d1-api"
+main = "worker_d1_api.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kiblat-properti-db"
+database_id = "GANTI_DENGAN_DATABASE_ID_D1_ANDA"
